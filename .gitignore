@@ -1,3 +1,5 @@
 /release/rtp.slider.light.dev.js
 /release/rtp.slider.exp.dev.js
 /release/rtp.slider.full.dev.js
+config.bat
+node_modules
